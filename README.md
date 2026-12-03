@@ -2,7 +2,7 @@
 
 <p align="center">
   <img 
-    src="screenshots/Screenshot%202026-12-03%20191724.png"
+    src="todoList/screenshot/Pastel To-Do List Theme Showcase.png"
     alt="Weather Forecast App"
     width="850"
     style="border-radius: 24px;"
